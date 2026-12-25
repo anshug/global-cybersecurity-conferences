@@ -1,0 +1,330 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//anshug//global-cybersecurity-conferences//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Global Cybersecurity Conferences 2027
+BEGIN:VEVENT
+UID:cybertech-global-tel-aviv-2027@global-cybersecurity-conferences
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270128
+SUMMARY:Cybertech Global Tel Aviv
+LOCATION:Tel Aviv\, Israel
+URL:https://www.cybertechisrael.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:black-hat-asia-2027@global-cybersecurity-conferences
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270304
+SUMMARY:Black Hat Asia
+LOCATION:Singapore
+URL:https://blackhat.com/asia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gartner-identity-access-management-summit-uk-2027@global-cybersecurity
+ -conferences
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270310
+SUMMARY:Gartner Identity & Access Management Summit (UK)
+LOCATION:London\, UK
+URL:https://www.gartner.com/en/conferences/emea/identity-access-management
+ -uk
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fs-isac-americas-spring-summit-2027@global-cybersecurity-conferences
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270318
+SUMMARY:FS-ISAC Americas Spring Summit
+LOCATION:Orlando\, FL\, USA
+URL:https://www.fsisac.com/events
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kubecon-cloudnativecon-europe-2027@global-cybersecurity-conferences
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270319
+SUMMARY:KubeCon + CloudNativeCon Europe
+LOCATION:Barcelona\, Spain
+URL:https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bsidessf-2027@global-cybersecurity-conferences
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270405
+SUMMARY:BSidesSF
+LOCATION:San Francisco\, CA\, USA
+URL:https://bsidessf.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rsac-conference-2027@global-cybersecurity-conferences
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270409
+SUMMARY:RSAC Conference
+LOCATION:San Francisco\, CA\, USA
+URL:https://www.rsaconference.com/usa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:internet-identity-workshop-iiw-44-2027@global-cybersecurity-conference
+ s
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270430
+SUMMARY:Internet Identity Workshop (IIW 44)
+LOCATION:Mountain View\, CA\, USA
+URL:https://internetidentityworkshop.com/upcoming-events/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cybertech-latin-america-2027@global-cybersecurity-conferences
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270506
+SUMMARY:Cybertech Latin America
+LOCATION:Panama City\, Panama
+URL:https://panama.cybertechconference.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isaca-north-america-conference-2027@global-cybersecurity-conferences
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270508
+SUMMARY:ISACA North America Conference
+LOCATION:Chicago\, IL\, USA
+URL:https://www.isaca.org/training-and-events/conferences/isaca-north-amer
+ ica-conference
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:european-identity-and-cloud-conference-eic-2027@global-cybersecurity-c
+ onferences
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270515
+SUMMARY:European Identity and Cloud Conference (EIC)
+LOCATION:Berlin\, Germany
+URL:https://www.kuppingercole.com/events/eic2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:innovate-cybersecurity-summit-spring-2027@global-cybersecurity-confere
+ nces
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270519
+SUMMARY:Innovate Cybersecurity Summit - Spring
+LOCATION:Marco Island\, FL\, USA
+URL:https://www.innovatecybersecuritysummit.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:black-hat-middle-east-africa-2027@global-cybersecurity-conferences
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270603
+SUMMARY:Black Hat Middle East & Africa
+LOCATION:Riyadh\, Saudi Arabia
+URL:https://blackhatmea.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cisco-live-2027@global-cybersecurity-conferences
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270611
+SUMMARY:Cisco Live
+LOCATION:Las Vegas\, NV\, USA
+URL:https://www.ciscolive.com/global/cisco-live-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:infosecurity-europe-2027@global-cybersecurity-conferences
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270611
+SUMMARY:Infosecurity Europe
+LOCATION:London\, UK
+URL:https://www.infosecurityeurope.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gartner-cybersecurity-risk-management-summit-2027@global-cybersecurity
+ -conferences
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270617
+SUMMARY:Gartner Cybersecurity & Risk Management Summit
+LOCATION:National Harbor\, MD\, USA
+URL:https://www.gartner.com/en/conferences/na/security-risk-management-us
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:identiverse-2027@global-cybersecurity-conferences
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270702
+SUMMARY:Identiverse
+LOCATION:Las Vegas\, NV\, USA
+URL:https://identiverse.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:black-hat-usa-2027@global-cybersecurity-conferences
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270806
+SUMMARY:Black Hat USA
+LOCATION:Las Vegas\, NV\, USA
+URL:https://blackhat.com/events.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:def-con-35-2027@global-cybersecurity-conferences
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270809
+SUMMARY:DEF CON 35
+LOCATION:Las Vegas\, NV\, USA
+URL:https://defcon.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:renderatl-2027@global-cybersecurity-conferences
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270820
+SUMMARY:RenderATL
+LOCATION:Atlanta\, GA\, USA
+URL:https://renderatl.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:evanta-global-ciso-executive-summit-2027@global-cybersecurity-conferen
+ ces
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270916
+SUMMARY:Evanta Global CISO Executive Summit
+LOCATION:San Antonio\, TX\, USA
+URL:https://www.evanta.com/ciso/global/global-ciso-executive-summit-8508
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:infosec-world-2027@global-cybersecurity-conferences
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270923
+SUMMARY:InfoSec World
+LOCATION:Denver\, CO\, USA
+URL:https://www.infosecworldusa.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:national-cyber-summit-2027@global-cybersecurity-conferences
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270924
+SUMMARY:National Cyber Summit
+LOCATION:Huntsville\, AL\, USA
+URL:https://nationalcybersummit.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:innovate-cybersecurity-summit-fall-2027@global-cybersecurity-conferenc
+ es
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271006
+SUMMARY:Innovate Cybersecurity Summit - Fall
+LOCATION:Scottsdale\, AZ\, USA
+URL:https://www.innovatecybersecuritysummit.com/scottsdale-summit
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fido-alliance-authenticate-2027@global-cybersecurity-conferences
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271022
+SUMMARY:FIDO Alliance Authenticate
+LOCATION:San Antonio\, TX\, USA
+URL:https://authenticatecon.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sector-2027@global-cybersecurity-conferences
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271029
+SUMMARY:SecTor
+LOCATION:Toronto\, Canada
+URL:https://blackhat.com/sector/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kubecon-cloudnativecon-north-america-2027@global-cybersecurity-confere
+ nces
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271112
+SUMMARY:KubeCon + CloudNativeCon North America
+LOCATION:New Orleans\, LA\, USA
+URL:https://events.linuxfoundation.org/kubecon-cloudnativecon-north-americ
+ a/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-re-invent-now-includes-re-inforce-2027@global-cybersecurity-confer
+ ences
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271129
+DTEND;VALUE=DATE:20271204
+SUMMARY:AWS re:Invent (now includes re:Inforce)
+LOCATION:Las Vegas\, NV\, USA
+URL:https://reinvent.awsevents.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:health-isac-fall-americas-summit-2027@global-cybersecurity-conferences
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271129
+DTEND;VALUE=DATE:20271204
+SUMMARY:Health-ISAC Fall Americas Summit
+LOCATION:Monterey\, CA\, USA
+URL:https://health-isac.org/summits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gartner-identity-access-management-summit-us-2027@global-cybersecurity
+ -conferences
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271209
+SUMMARY:Gartner Identity & Access Management Summit (US)
+LOCATION:Las Vegas\, NV\, USA
+URL:https://www.gartner.com/en/conferences/na/identity-access-management-u
+ s
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gitex-global-2027@global-cybersecurity-conferences
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271210
+SUMMARY:GITEX Global
+LOCATION:Dubai\, United Arab Emirates
+URL:https://www.gitex.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use or adapt this list, please cite it as below."
+title: "Global Cybersecurity Conferences 2027"
+type: dataset
+authors:
+  - given-names: Anshu
+    family-names: Gupta
+    affiliation: Fixin Security
+    website: "https://www.linkedin.com/in/fromanshu/"
+url: "https://anshug.github.io/global-cybersecurity-conferences/"
+repository-code: "https://github.com/anshug/global-cybersecurity-conferences"
+license: CC-BY-4.0
+keywords:
+  - cybersecurity conferences
+  - infosec conferences
+  - call for papers
+  - CFP
+  - CISO events

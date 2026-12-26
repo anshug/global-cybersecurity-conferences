@@ -1,0 +1,60 @@
+# Global Cybersecurity Conferences 2027
+
+> 38 security conferences around the world in 2027, with dates, locations, call for papers (CFP) deadlines and official links. Curated by Anshu Gupta. Updated 25 December 2026. Licensed under CC BY 4.0, attribution to Anshu Gupta required.
+
+## Files
+
+- [Web page](https://anshug.github.io/global-cybersecurity-conferences/)
+- [Calendar file (.ics)](https://anshug.github.io/global-cybersecurity-conferences/conferences-2027.ics)
+- [Spreadsheet (.csv)](https://anshug.github.io/global-cybersecurity-conferences/conferences.csv)
+- [Source on GitHub](https://github.com/anshug/global-cybersecurity-conferences)
+
+## Conferences
+
+- [Cybertech Global Tel Aviv](https://www.cybertechisrael.com/): Jan 25-27, Tel Aviv, Israel
+- [Black Hat Asia](https://blackhat.com/asia/): Feb 28 - Mar 3, Singapore. CFP: Closed Oct 20, 2026
+- [Gartner Identity & Access Management Summit (UK)](https://www.gartner.com/en/conferences/emea/identity-access-management-uk): Mar 8-9, London, UK
+- [FS-ISAC Americas Spring Summit](https://www.fsisac.com/events): Mar 14-17, Orlando, FL, USA
+- [KubeCon + CloudNativeCon Europe](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/): Mar 15-18, Barcelona, Spain. CFP: Closed Oct 11, 2026
+- [BSidesSF](https://bsidessf.org/): Apr 3-4, San Francisco, CA, USA. CFP: Closed Nov 13, 2026
+- [RSAC Conference](https://www.rsaconference.com/usa): Apr 5-8, San Francisco, CA, USA. CFP: Closed Oct 9, 2026
+- [Internet Identity Workshop (IIW 44)](https://internetidentityworkshop.com/upcoming-events/): Apr 27-29, Mountain View, CA, USA. No CFP: attendees set the agenda on the day
+- [Cybertech Latin America](https://panama.cybertechconference.com/): May 4-5, Panama City, Panama
+- [ISACA North America Conference](https://www.isaca.org/training-and-events/conferences/isaca-north-america-conference): May 5-7, Chicago, IL, USA. CFP: Closed
+- [European Identity and Cloud Conference (EIC)](https://www.kuppingercole.com/events/eic2027): May 11-14, Berlin, Germany. CFP: Closed Oct 31, 2026
+- [Innovate Cybersecurity Summit - Spring](https://www.innovatecybersecuritysummit.com/): May 16-18, Marco Island, FL, USA
+- [Black Hat Middle East & Africa](https://blackhatmea.com/): May 31 - Jun 2, Riyadh, Saudi Arabia
+- [Cisco Live](https://www.ciscolive.com/global/cisco-live-2027.html): Jun 6-10, Las Vegas, NV, USA
+- [Infosecurity Europe](https://www.infosecurityeurope.com/): Jun 8-10, London, UK
+- [Gartner Cybersecurity & Risk Management Summit](https://www.gartner.com/en/conferences/na/security-risk-management-us): Jun 14-16, National Harbor, MD, USA
+- [Identiverse](https://identiverse.com/): Jun 28 - Jul 1, Las Vegas, NV, USA. CFP: Open now: no closing date published
+- [Black Hat USA](https://blackhat.com/events.html): Jul 31 - Aug 5, Las Vegas, NV, USA. CFP: Opens Feb 2027, closes Mar 2027 (exact dates TBA)
+- [DEF CON 35](https://defcon.org/): Aug 5-8, Las Vegas, NV, USA
+- [RenderATL](https://renderatl.com/): Aug 18-19, Atlanta, GA, USA
+- [CrowdStrike Fal.Con](https://www.crowdstrike.com/en-us/events/fal-con/las-vegas/): Aug-Sep (TBA), Las Vegas, NV, USA
+- [Evanta Global CISO Executive Summit](https://www.evanta.com/ciso/global/global-ciso-executive-summit-8508): Sep 13-15, San Antonio, TX, USA
+- [InfoSec World](https://www.infosecworldusa.com/): Sep 20-22, Denver, CO, USA. CFP: Expected to open Jan 2027
+- [National Cyber Summit](https://nationalcybersummit.com/): Sep 21-23, Huntsville, AL, USA. CFP: Open now: closes May 31, 2027
+- [Innovate Cybersecurity Summit - Fall](https://www.innovatecybersecuritysummit.com/scottsdale-summit): Oct 3-5, Scottsdale, AZ, USA
+- [FIDO Alliance Authenticate](https://authenticatecon.com/): Oct 18-21, San Antonio, TX, USA
+- [SecTor](https://blackhat.com/sector/): Oct 26-28, Toronto, Canada
+- [Internet Identity Workshop (IIW 45)](https://internetidentityworkshop.com/upcoming-events/): Oct (TBA), Mountain View, CA, USA. No CFP: attendees set the agenda on the day
+- [ELC Annual (Engineering Leadership Conference)](https://sfelc.com/): Oct (TBA), San Francisco, CA, USA
+- [KubeCon + CloudNativeCon North America](https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america/): Nov 8-11, New Orleans, LA, USA. CFP: Details not published yet
+- [AWS re:Invent (now includes re:Inforce)](https://reinvent.awsevents.com/): Nov 29 - Dec 3, Las Vegas, NV, USA
+- [Health-ISAC Fall Americas Summit](https://health-isac.org/summits/): Nov 29 - Dec 3, Monterey, CA, USA
+- [Gartner Identity & Access Management Summit (US)](https://www.gartner.com/en/conferences/na/identity-access-management-us): Dec 6-8, Las Vegas, NV, USA
+- [GITEX Global](https://www.gitex.com/): Dec 6-9, Dubai, United Arab Emirates
+- [Black Hat Europe](https://blackhat.com/europe/): Dec (TBA), London, UK
+- [Annual Information Security Summit (AISS) by DSCI](https://www.dsci.in/events/aiss): Dec (TBA), New Delhi, India
+- [Cybertech New York](https://www.cybertechconference.com/): TBA, New York, NY, USA
+- [Cybertech Africa](https://www.cybertechconference.com/): TBA, City to be announced, Africa
+
+## Related
+
+- [Bay Area Cyber Map](https://anshug.github.io/bay-area-cyber-map/)
+- [New York City Cyber Map](https://anshug.github.io/nyc-cyber-map/)
+- [Washington DC Cyber Map](https://anshug.github.io/washington-dc-cyber-map/)
+- [Boston Cyber Map](https://anshug.github.io/boston-cyber-map/)
+- [Tejas Cyber Network](https://www.tejascybernetwork.com/)
+- [Anshu Gupta](https://www.anshugupta.com/)

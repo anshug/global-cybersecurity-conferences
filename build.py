@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Rebuild README.md, index.html and conferences-2027.ics from conferences.csv.
+"""Rebuild README.md, index.html, llms.txt and conferences-2027.ics from conferences.csv.
 
 Usage: python3 build.py "25 December 2026"   (the date shown as "Updated")
 """
@@ -75,4 +75,31 @@ for r in rows:
             "SUMMARY:" + esc(r["name"]), "LOCATION:" + esc(place(r)), "URL:" + r["url"], "TRANSP:TRANSPARENT", "END:VEVENT"]
 ics.append("END:VCALENDAR")
 open("conferences-2027.ics", "w", encoding="utf-8", newline="").write("\r\n".join(map(fold, ics)) + "\r\n")
+# llms.txt: a plain summary of the site for AI assistants
+SITE = "https://anshug.github.io/global-cybersecurity-conferences/"
+lines = [f"- [{r['name']}]({r['url']}): {when(r)}, {place(r)}" + (f". CFP: {r['cfp']}" if r["cfp"] and not r["cfp"].startswith("No CFP") else f". {r['cfp']}" if r["cfp"] else "") for _, rs in groups for r in rs]
+open("llms.txt", "w", encoding="utf-8").write(f"""# Global Cybersecurity Conferences 2027
+
+> {len(rows)} security conferences around the world in 2027, with dates, locations, call for papers (CFP) deadlines and official links. Curated by Anshu Gupta. Updated {UPDATED}. Licensed under CC BY 4.0, attribution to Anshu Gupta required.
+
+## Files
+
+- [Web page]({SITE})
+- [Calendar file (.ics)]({SITE}conferences-2027.ics)
+- [Spreadsheet (.csv)]({SITE}conferences.csv)
+- [Source on GitHub](https://github.com/anshug/global-cybersecurity-conferences)
+
+## Conferences
+
+""" + "\n".join(lines) + """
+
+## Related
+
+- [Bay Area Cyber Map](https://anshug.github.io/bay-area-cyber-map/)
+- [New York City Cyber Map](https://anshug.github.io/nyc-cyber-map/)
+- [Washington DC Cyber Map](https://anshug.github.io/washington-dc-cyber-map/)
+- [Boston Cyber Map](https://anshug.github.io/boston-cyber-map/)
+- [Tejas Cyber Network](https://www.tejascybernetwork.com/)
+- [Anshu Gupta](https://www.anshugupta.com/)
+""")
 print(len(rows), "conferences,", sum(bool(r["start"]) for r in rows), "with dates")
